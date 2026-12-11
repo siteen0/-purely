@@ -1,0 +1,205 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, Arial, sans-serif;
+  line-height: 1.5;
+  color: #161b22;
+  background: #f6f8fa;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Шапка сайту */
+.header {
+  background: #ffffff;
+  border-bottom: 1px solid #d0d7de;
+  padding: 12px 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.header__inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo-img {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+  border-radius: 50%;
+}
+
+.logo-text {
+  font-weight: 700;
+  font-size: 1.4rem;
+  color: #0969da;
+}
+
+.phone {
+  color: #161b22;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1.1rem;
+  border: 1.5px solid #d0d7de;
+  padding: 8px 16px;
+  border-radius: 20px;
+  transition: all 0.2s ease;
+}
+
+.phone:hover {
+  background: #0969da;
+  color: #ffffff;
+  border-color: #0969da;
+}
+
+/* Hero секція */
+.hero {
+  background: #ffffff;
+  padding: 50px 0;
+  border-bottom: 1px solid #d0d7de;
+}
+
+.hero__content {
+  max-width: 720px;
+}
+
+.hero h1 {
+  font-size: 2.3rem;
+  line-height: 1.2;
+  margin-bottom: 16px;
+  color: #0d1117;
+}
+
+.descript {
+  font-size: 1.1rem;
+  color: #57606a;
+  margin-bottom: 24px;
+}
+
+/* Кнопки */
+.btn {
+  display: inline-block;
+  padding: 14px 28px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1.05rem;
+  transition: background-color 0.2s;
+  text-align: center;
+}
+
+.btn--primary {
+  background: #1f883d;
+  color: #ffffff;
+}
+
+.btn--primary:hover {
+  background: #1a7434;
+}
+
+.btn--secondary {
+  background: #0969da;
+  color: #ffffff;
+}
+
+.btn--secondary:hover {
+  background: #085cc1;
+}
+
+/* Переваги */
+section {
+  padding: 48px 0;
+}
+
+h2 {
+  font-size: 1.6rem;
+  margin-bottom: 24px;
+  color: #0d1117;
+}
+
+.features-list {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.features-list li {
+  background: #ffffff;
+  border: 1px solid #d0d7de;
+  border-radius: 8px;
+  padding: 20px;
+  font-size: 1.05rem;
+}
+
+.features-list li::before {
+  content: "✓";
+  display: inline-block;
+  color: #1f883d;
+  font-weight: bold;
+  margin-right: 8px;
+}
+
+/* Відгуки */
+.reviews-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.review-card {
+  background: #ffffff;
+  border: 1px solid #d0d7de;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.review-card p {
+  font-style: italic;
+  margin-bottom: 12px;
+}
+
+.review-card span {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #57606a;
+}
+
+/* Заклик до дії внизу */
+.cta-bottom {
+  background: #ffffff;
+  border-top: 1px solid #d0d7de;
+  border-bottom: 1px solid #d0d7de;
+  text-align: center;
+}
+
+.cta-bottom .descript {
+  margin: 0 auto 24px;
+  max-width: 600px;
+}
+
+/* Футер */
+.footer {
+  padding: 24px 0;
+  text-align: center;
+  font-size: 0.9rem;
+  color: #57606a;
+}
